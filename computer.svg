@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="400" height="300" viewBox="0 0 400 300" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- Monitor Stand -->
+  <path d="M180 250 L220 250 L210 280 L190 280 Z" fill="#444444"/>
+  <!-- Monitor Base -->
+  <rect x="160" y="280" width="80" height="10" rx="2" fill="#333333"/>
+  <!-- Monitor Frame -->
+  <rect x="40" y="40" width="320" height="210" rx="10" fill="#333333"/>
+  <!-- Screen -->
+  <rect x="50" y="50" width="300" height="190" rx="5" fill="#ffffff"/>
+  <!-- Code Lines -->
+  <rect x="70" y="70" width="200" height="4" rx="2" fill="#FF69B4" opacity="0.6"/>
+  <rect x="70" y="85" width="150" height="4" rx="2" fill="#FF69B4" opacity="0.6"/>
+  <rect x="70" y="100" width="180" height="4" rx="2" fill="#FF69B4" opacity="0.6"/>
+  <rect x="70" y="115" width="120" height="4" rx="2" fill="#FF69B4" opacity="0.6"/>
+  <!-- Window Controls -->
+  <circle cx="65" cy="62" r="3" fill="#ff605c"/>
+  <circle cx="75" cy="62" r="3" fill="#ffbd44"/>
+  <circle cx="85" cy="62" r="3" fill="#00ca4e"/>
+</svg>

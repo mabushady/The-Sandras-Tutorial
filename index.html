@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>The Sandra's Tutorial</title>
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container">
+  <h1>The Sandra's Tutorial</h1>
+      <nav>
+        <a href="#about">About</a>
+        <a href="#features">Features</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section id="hero" class="hero">
+      <img src="images/lady-face.svg" alt="Stylized lady face logo" class="logo">
+      <h2>Welcome</h2>
+      <p>A simple, responsive starter website scaffold.</p>
+      <a class="btn" href="#about">Learn more</a>
+    </section>
+
+    <section id="about" class="card">
+      <h3>About</h3>
+      <p>This site is a minimal starting point. Edit the files under the project root to customize it.</p>
+    </section>
+
+    <section id="features" class="card">
+      <h3>Features</h3>
+      <ul>
+        <li>Responsive layout</li>
+        <li>Lightweight CSS</li>
+        <li>Vanilla JS for interactivity</li>
+      </ul>
+    </section>
+
+    <section id="contact" class="card">
+      <h3>Contact</h3>
+      <form id="contactForm">
+        <label for="name">Name</label>
+        <input id="name" name="name" required />
+
+        <label for="email">Email</label>
+        <input id="email" name="email" type="email" required />
+
+        <label for="message">Message</label>
+        <textarea id="message" name="message" rows="4"></textarea>
+
+        <button type="submit" class="btn">Send</button>
+      </form>
+      <div id="formMessage" role="status" aria-live="polite"></div>
+    </section>
+  </main>
+
+    <footer class="site-footer">
+    <div class="container">© "The Sandra's Tutorial" - Built with care</div>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
